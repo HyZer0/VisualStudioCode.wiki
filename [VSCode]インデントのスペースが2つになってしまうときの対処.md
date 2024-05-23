@@ -1,6 +1,6 @@
-## 以下の手順を実施
+## 通常の設定の場合
 
-1. 下歯車マーク > 設定 > 設定の検索にて以下を記載
+1. 歯車マーク > 設定 > 設定の検索にて以下を記載
     ```
     @ext:yzhang.markdown-all-in-one
     ```
@@ -9,6 +9,7 @@
 3. 修正がされていれば、完了
 
 ## Markdown All in One が拡張機能として追加されている場合
+
 1. 以下の設定に変更すること（デフォルト: `adaptive`）
     ```
     "markdown.extension.list.indentationSize": "inherit"
